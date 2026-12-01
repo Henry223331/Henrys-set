@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Combined Rotating Rings & Rolling Ball</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      min-height: 100vh;
+      margin: 0;
+      background-color: burlywood;
+    }
+
+    main {
+      position: relative;
+      width: 260px;
+      height: 260px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    div {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border: 3px solid black;
+      border-radius: 50%;
+      animation: spin-clockwise 8s linear infinite;
+    }
+
+    section {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 120px;
+      height: 120px;
+      margin-top: -60px;
+      margin-left: -60px;
+      border: 3px solid black;
+      border-radius: 50%;
+      animation: spin-anticlockwise 6s linear infinite;
+    }
+
+    span, b {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border: 2px solid black;
+      background-color: red;
+      border-radius: 50%;
+      margin-top: -11px;
+      margin-left: -11px;
+    }
+
+    span {
+      animation: spin-clockwise 3s linear infinite;
+    }
+
+    b {
+      background-color: blue;
+      animation: spin-anticlockwise 3s linear infinite;
+    }
+
+    div > span:nth-of-type(1) { top: 0%; left: 50%; }
+    div > span:nth-of-type(2) { top: 50%; left: 100%; }
+    div > span:nth-of-type(3) { top: 100%; left: 50%; }
+    div > span:nth-of-type(4) { top: 50%; left: 0%; }
+
+    section > b:nth-of-type(1) { top: 0%; left: 50%; }
+    section > b:nth-of-type(2) { top: 50%; left: 100%; }
+    section > b:nth-of-type(3) { top: 100%; left: 50%; }
+    section > b:nth-of-type(4) { top: 50%; left: 0%; }
+
+    figure {
+      position: relative;
+      width: 320px;
+      height: 80px;
+      margin: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    hr {
+      width: 100%;
+      border: none;
+      border-top: 3px dashed #333;
+      margin: 0;
+    }
+
+    i {
+      position: absolute;
+      left: 0;
+      bottom: 42px;
+      width: 36px;
+      height: 36px;
+      border: 3px solid black;
+      border-radius: 50%;
+      background-color: red;
+      animation: roll-back-and-forth 3s ease-in-out infinite;
+    }
+
+    @keyframes spin-clockwise {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes spin-anticlockwise {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(-360deg);
+      }
+    }
+
+    @keyframes roll-back-and-forth {
+      0% {
+        left: 0;
+        transform: rotate(0deg);
+      }
+      50% {
+        left: calc(100% - 36px);
+        transform: rotate(360deg);
+      }
+      100% {
+        left: 0;
+        transform: rotate(0deg);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <div>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+
+      <section>
+        <b></b>
+        <b></b>
+        <b></b>
+        <b></b>
+      </section>
+    </div>
+  </main>
+
+  <figure>
+    <hr>
+    <i></i>
+  </figure>
+
+</body>
+</html>

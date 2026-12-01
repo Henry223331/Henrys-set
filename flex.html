@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rotating Rings</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #f4f4f8;
+    }
+
+    figure {
+      position: relative;
+      width: 260px;
+      height: 260px;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    div {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border: 3px solid #222;
+      border-radius: 50%;
+      animation: spin-clockwise 8s linear infinite;
+    }
+
+    section {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 120px;
+      height: 120px;
+      margin-top: -60px;
+      margin-left: -60px;
+      border: 3px solid #222;
+      border-radius: 50%;
+      animation: spin-anticlockwise 6s linear infinite;
+    }
+
+    span, b {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border: 2px solid #222;
+      background-color: #ffd166;
+      border-radius: 50%;
+      margin-top: -11px;
+      margin-left: -11px;
+    }
+
+    span {
+      animation: spin-clockwise 3s linear infinite;
+    }
+
+    b {
+      background-color: #8ecae6;
+      animation: spin-anticlockwise 3s linear infinite;
+    }
+
+    div > span:nth-of-type(1) { top: 0%; left: 50%; }
+    div > span:nth-of-type(2) { top: 50%; left: 100%; }
+    div > span:nth-of-type(3) { top: 100%; left: 50%; }
+    div > span:nth-of-type(4) { top: 50%; left: 0%; }
+
+    section > b:nth-of-type(1) { top: 0%; left: 50%; }
+    section > b:nth-of-type(2) { top: 50%; left: 100%; }
+    section > b:nth-of-type(3) { top: 100%; left: 50%; }
+    section > b:nth-of-type(4) { top: 50%; left: 0%; }
+
+    @keyframes spin-clockwise {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes spin-anticlockwise {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(-360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <figure>
+    <div>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+
+      <section>
+        <b></b>
+        <b></b>
+        <b></b>
+        <b></b>
+      </section>
+    </div>
+  </figure>
+
+</body>
+</html>

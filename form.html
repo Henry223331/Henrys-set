@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body {
+  background-color: black;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-areas:
+    "create hero hero schedule"
+    "create manage consistent schedule"
+    "write manage consistent schedule"
+    "write growth followers followers";
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
+
+header {
+  grid-area: create;
+  background-color: blueviolet;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+aside {
+  grid-area: write;
+  background-color: gold;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+figure {
+  grid-area: hero;
+  background-color: mediumslateblue;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin: 0;
+}
+
+nav {
+  grid-area: span;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+footer {
+  grid-area: consistent;
+  background-color: aqua;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+div {
+  grid-area: growth;
+  background-color: greenyellow;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+summary {
+  grid-area: followers;
+  list-style: none;
+  background-color: mediumslateblue;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+blockquote {
+  grid-area: schedule;
+  background-color: thistle;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 0;
+}
+
+button {
+  background-color: gold;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+span {
+  background-color: lavender;
+  color: black;
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+em {
+  color: mediumslateblue;
+}
+</style>
+<body>
+
+  <main>
+    <header>
+      <h3>Create and schedule content <em>quicker.</em></h3>
+      <button>Create Post +</button>
+    </header>
+
+    <aside>
+      <h3>Write your content using AI.</h3>
+      <p>Give me 5 tips to grow my followers!</p>
+      <p>Here are 5 tips for you...</p>
+    </aside>
+
+    <figure>
+      <h2>Social Media 10x <i>Faster</i> with AI</h2>
+      <p>⭐⭐⭐⭐⭐</p>
+      <p>Over 4,000 5-star reviews</p>
+    </figure>
+
+    <nav>
+      <p><span>@YourCo</span> <span>@YourCo</span></p>
+      <h4>Manage multiple accounts and platforms.</h4>
+    </nav>
+
+    <footer>
+      <h4>Maintain a consistent posting schedule.</h4>
+      <table>
+        <tr>
+          <th>August 2024</th>
+        </tr>
+        <tr>
+          <td>✓ ✓ ✓ ✓</td>
+        </tr>
+      </table>
+    </footer>
+
+    <div>
+      <h2>&gt;56%</h2>
+      <p>faster audience growth</p>
+      <p><span>👩🏽</span> <span>🧔🏾</span> <span>🧑🏻</span></p>
+    </div>
+
+    <summary>
+      <p>Follower Growth: 20,642</p>
+      <p><span>↑ 89,532</span></p>
+      <h3>Grow followers with non-stop content.</h3>
+    </summary>
+
+    <blockquote>
+      <h3>Schedule to social media.</h3>
+      <p>Best Time to Post: <span>Most Active</span></p>
+      <p>Mon Tue Wed Thu</p>
+      <p>Optimize post timings to publish content at the perfect time for your audience.</p>
+    </blockquote>
+  </main>
+
+</body>
+</html>
